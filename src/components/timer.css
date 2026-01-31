@@ -1,0 +1,51 @@
+.timer-app {
+  width: 320px;
+  margin: 100px auto;
+  padding: 25px;
+  text-align: center;
+  background: #f4f6f8;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.timer-app h1 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.time-display {
+  font-size: 48px;
+  font-family: monospace;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-between;
+}
+
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.start {
+  background-color: #4caf50;
+}
+
+.stop {
+  background-color: #f44336;
+}
+
+.reset {
+  background-color: #2196f3;
+}
+
+button:hover {
+  opacity: 0.85;
+}
